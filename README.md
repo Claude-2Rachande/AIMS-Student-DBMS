@@ -151,16 +151,48 @@ python main.py
 
 ## Author
 
-Jean Claude Maniriho
+### Jean Claude Maniriho
 
-Mastercard Foundation Scholar – AIMS Rwanda
+Mastercard Foundation Scholar at AIMS Rwanda pursuing a Master's degree in Mathematical Sciences (Epidemiology), with a strong academic foundation in Mathematical Statistics from the University of Rwanda.
 
-Mathematical Statistics and Data Science
+I am a Full-Stack Developer, Data Scientist, and Researcher passionate about applying mathematics, statistics, software engineering, and machine learning to solve real-world problems in public health, education, and decision-making systems.
+
+Currently involved in research on the effects of climate change indicators on the spatial distribution of malaria infections among school children in Kenya, in collaboration with AIMS Rwanda and KEMRI.
+
+### Technical Skills
+
+* Python
+* Django
+* SQL & Database Design
+* SQLite & PostgreSQL
+* HTML, CSS, JavaScript
+* Git & GitHub
+* R Programming
+* Statistical Modeling
+* Machine Learning
+* Survival Analysis
+* Spatial Data Analysis
+
+### Areas of Interest
+
+* Epidemiology
+* Data Science
+* Artificial Intelligence
+* Software Development
+* Public Health Analytics
+* Climate and Health Research
+* Database Systems
+* Decision Science
+
+### Connect with Me
 
 GitHub: https://github.com/Claude-2Rachande
 
----
+LinkedIn: https://www.linkedin.com/in/jean-claude-maniriho-3a308929b
 
-## License
+### Vision
 
-This project is developed for educational and academic purposes.
+My goal is to develop innovative data-driven and technology-based solutions that contribute to improving healthcare systems, education, and evidence-based decision-making across Africa.
+
+
+
